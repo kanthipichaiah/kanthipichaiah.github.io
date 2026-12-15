@@ -1,0 +1,6 @@
+{
+  "name": "Kanthi's Kitchen — Homegrown South Indian Recipes",
+  "description": "A curated, searchable archive of Kanthi Pichaiah's traditional South Indian homegrown recipes, spice blends, and kitchen remedies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
